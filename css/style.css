@@ -100,3 +100,27 @@
       .c-disco  { right: 4%;  top: 26%;    width: 44%; transform: rotate(8deg);  z-index: 0; }
       .c-girls  { left: -8%;  bottom: 10%; width: 40%; transform: rotate(-7deg); z-index: 3; }
       .c-camera { right: -2%; bottom: 5%;  width: 52%; transform: rotate(6deg);  z-index: 2; }
+      
+      /* 9. STRISCIA */
+      .strip {
+        background: var(--burgundy);
+        color: var(--cream);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 34px;
+        padding: 16px 24px;
+        font: 600 1.25rem "Fraunces", serif;
+      }
+      
+      /* 10. ABOUT */
+      .about { background: var(--pink-light); padding: 90px 0; }
+      .eyebrow { font-weight: 700; margin: 0 0 10px; }
+      .about h3 { color: var(--pink-dark); font-size: 1.6rem; }
+      
+      /* collage di questa sezione: più basso di quello dell'hero */
+      .collage-about { aspect-ratio: 1 / .95; }
+      .c-love      { left: 0;   top: 4%;  width: 46%; transform: rotate(-3deg); }
+      .c-dachshund { right: 2%; top: 3%;  width: 42%; transform: rotate(-3deg); z-index: 1; }
+      .c-shirt     { right: 0;  top: 37%; width: 54%; transform: rotate(4deg);  z-index: 2; }
+      .c-cocker    { left: -4%; bottom: -8%; width: 20%; transform: rotate(-4deg); }
