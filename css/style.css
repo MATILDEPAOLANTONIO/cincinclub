@@ -123,4 +123,4 @@
       .c-love      { left: 0;   top: 4%;  width: 46%; transform: rotate(-3deg); }
       .c-dachshund { right: 2%; top: 3%;  width: 42%; transform: rotate(-3deg); z-index: 1; }
       .c-shirt     { right: 0;  top: 37%; width: 54%; transform: rotate(4deg);  z-index: 2; }
-      .c-cocker    { left: -4%; bottom: -8%; width: 20%; transform: rotate(-4deg); }
+      .c-cocker    { left: -4%; bottom: -2%; width: 20%; transform: rotate(-4deg); }
