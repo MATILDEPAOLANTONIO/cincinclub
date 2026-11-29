@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Aperitivo at the Navigli | Cin Cin Club</title>
+  <meta name="description" content="Aperitivo at the Navigli with Cin Cin Club: Friday 4 December, 18:30, €25.">
+  <meta name="theme-color" content="#BFDDF2">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Fraunces:ital,wght@0,600;1,500&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap">
+
+  <!-- "../" significa: esci dalla cartella events e vai nella cartella principale -->
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html"><img src="../images/logo.png" alt="Cin Cin Club - home"></a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#events">Events</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a class="btn" href="../index.html#join">Join WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="top" class="event">
+      <div class="wrap split">
+        <div class="event-info">
+          <a class="back" href="../index.html#events">← Back to all events</a>
+          <h1>Aperitivo at the Navigli</h1>
+          <p class="event-lead">Golden hour, a spritz in your hand and a table full of snacks. Join the people of Cin Cin Club for an aperitivo by the canals. No need to know anyone: we’ll save you a seat.</p>
+          <ul class="details">
+            <li><strong>When</strong> <time datetime="2026-12-04T18:30">Friday 4 December · 18:30</time></li>
+            <li><strong>Where</strong> La Dolce Spritzeria, Naviglio Grande</li>
+            <li><strong>Price</strong> €25</li>
+            <li><strong>Included</strong> One drink, a sharing platter, and a lot of memories, laughs and new friends</li>
+          </ul>
+        </div>
+        <div class="event-photo">
+          <img src="../images/aperitivo.jpg" alt="A table with spritz cocktails and snacks">
+        </div>
+      </div>
+    </section>
+
+    <!-- PRENOTAZIONE FINTA: nessun dato viene inviato (vedi main.js) -->
+    <section id="booking" class="booking">
+      <div class="wrap narrow">
+        <h2>Save your spot</h2>
+        <p class="demo-note">This is a demo: no payment is taken and no data is saved.</p>
+        <form class="booking-form" id="booking-form">
+          <label for="name">Name</label>
+          <input id="name" type="text" required>
+
+          <label for="email">Email</label>
+          <input id="email" type="email" required>
+
+          <label for="seats">Number of spots</label>
+          <select id="seats">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+          </select>
+
+          <button class="btn" type="submit">Save my spot</button>
+        </form>
+        <p class="form-message" id="form-message" role="status"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a href="https://www.instagram.com/">Instagram</a> ·
+      <a href="https://www.whatsapp.com/">WhatsApp</a> ·
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+</body>
+</html>
