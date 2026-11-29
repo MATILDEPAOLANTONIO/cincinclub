@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Christmas Paint &amp; Sip | Cin Cin Club</title>
+  <meta name="description" content="Christmas Paint &amp; Sip with Cin Cin Club: Tuesday 22 December, 19:00, €28.">
+  <meta name="theme-color" content="#BFDDF2">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Fraunces:ital,wght@0,600;1,500&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html"><img src="../images/logo.png" alt="Cin Cin Club - home"></a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#events">Events</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a class="btn" href="../index.html#join">Join WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="top" class="event">
+      <div class="wrap split">
+        <div class="event-info">
+          <a class="back" href="../index.html#events">← Back to all events</a>
+          <h1>Christmas Paint &amp; Sip</h1>
+          <p class="event-lead">A cosy evening of painting, pink cocktails and Christmas lights. No talent required, just a little bit of messiness.</p>
+          <ul class="details">
+            <li><strong>When</strong> <time datetime="2026-12-22T19:00">Tuesday 22 December · 19:00</time></li>
+            <li><strong>Where</strong> Pink Palette Studio</li>
+            <li><strong>Price</strong> €28</li>
+            <li><strong>Included</strong> Everything you need: canvas, paints, brushes and a pink cocktail. Just bring your creativity and your wish to have fun</li>
+          </ul>
+        </div>
+        <div class="event-photo">
+          <img src="../images/christmas.jpg" alt="Pink cocktails with candy canes and mint">
+        </div>
+      </div>
+    </section>
+
+    <!-- PRENOTAZIONE FINTA: nessun dato viene inviato (vedi main.js) -->
+    <section id="booking" class="booking">
+      <div class="wrap narrow">
+        <h2>Save your spot</h2>
+        <p class="demo-note">This is a demo: no payment is taken and no data is saved.</p>
+        <form class="booking-form" id="booking-form">
+          <label for="name">Name</label>
+          <input id="name" type="text" required>
+
+          <label for="email">Email</label>
+          <input id="email" type="email" required>
+
+          <label for="seats">Number of spots</label>
+          <select id="seats">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+          </select>
+
+          <button class="btn" type="submit">Save my spot</button>
+        </form>
+        <p class="form-message" id="form-message" role="status"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a href="https://www.instagram.com/">Instagram</a> ·
+      <a href="https://www.whatsapp.com/">WhatsApp</a> ·
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sunday Walk with Dogs | Cin Cin Club</title>
+  <meta name="description" content="Sunday Walk with Dogs with Cin Cin Club: Sunday 13 December, 10:00, free.">
+  <meta name="theme-color" content="#BFDDF2">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&amp;family=Fraunces:ital,wght@0,600;1,500&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html"><img src="../images/logo.png" alt="Cin Cin Club - home"></a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#events">Events</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a class="btn" href="../index.html#join">Join WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="top" class="event">
+      <div class="wrap split">
+        <div class="event-info">
+          <a class="back" href="../index.html#events">← Back to all events</a>
+          <h1>Sunday Walk with Dogs</h1>
+          <p class="event-lead">A slow Sunday morning through the city, with four-legged friends. Bring your dog or come and meet everyone else’s: we’ll walk, chat and stop for a coffee together.</p>
+          <ul class="details">
+            <li><strong>When</strong> <time datetime="2026-12-13T10:00">Sunday 13 December · 10:00</time></li>
+            <li><strong>Meeting point</strong> Cordusio</li>
+            <li><strong>Price</strong> Free</li>
+            <li><strong>Good to know</strong> Get ready for endless cuddles and lots of adorable fluffy faces. Please look after your own furry friend: they’re the star of the walk, and you’re their manager.</li>
+          </ul>
+        </div>
+        <div class="event-photo">
+          <img src="../images/sunday-walk.jpg" alt="Illustration of a woman walking two dogs in an autumn park">
+        </div>
+      </div>
+    </section>
+
+    <!-- PRENOTAZIONE FINTA: nessun dato viene inviato (vedi main.js) -->
+    <section id="booking" class="booking">
+      <div class="wrap narrow">
+        <h2>Save your spot</h2>
+        <p class="demo-note">This is a demo: no payment is taken and no data is saved.</p>
+        <form class="booking-form" id="booking-form">
+          <label for="name">Name</label>
+          <input id="name" type="text" required>
+
+          <label for="email">Email</label>
+          <input id="email" type="email" required>
+
+          <label for="seats">Number of spots</label>
+          <select id="seats">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+          </select>
+
+          <button class="btn" type="submit">Save my spot</button>
+        </form>
+        <p class="form-message" id="form-message" role="status"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a href="https://www.instagram.com/">Instagram</a> ·
+      <a href="https://www.whatsapp.com/">WhatsApp</a> ·
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+</body>
+</html>
