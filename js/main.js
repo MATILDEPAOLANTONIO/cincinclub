@@ -1,5 +1,9 @@
 // ===== Cin Cin Club - main.js =====
 
+// DATA E ORA NEL TITOLO DELLA SCHEDA
+const now = new Date();
+document.title = document.title + " | loaded on " + now.toLocaleDateString() + " at " + now.toLocaleTimeString();
+
 // PRENOTAZIONE FINTA (mock-up dell'e-commerce)
 const form = document.querySelector('#booking-form');
 
