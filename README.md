@@ -61,3 +61,10 @@ HTML structure, CSS (flexbox, grid, responsive design), JavaScript functions and
 
 ### Use of AI
 AI tools were used as a supporting tool, mainly to proofread the wording and check the code for potential errors. All decisions, edits and implementation were made and reviewed by me.
+
+### Validation
+
+All pages pass the W3C validators with no errors:
+
+- HTML: [Nu Html Checker](https://validator.w3.org/) on the home page and the three event pages
+- CSS: [W3C CSS Validator](https://jigsaw.w3.org/css-validator/) on `css/style.css`
