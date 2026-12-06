@@ -176,6 +176,7 @@
 /* 13. HOW IT WORKS */
 .how { background: var(--blue-light); padding: 90px 0; }
 .how h2 { text-align: center; margin-bottom: 1.2em; }
+.how .eyebrow { text-align: center; }
 .steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
 .steps li { counter-increment: step; background: var(--cream); border-radius: 20px; padding: 28px; }
 .steps li::before { content: counter(step, decimal-leading-zero); display: block; font: 600 2.75rem "Fraunces", serif; color: var(--pink-dark); line-height: 1; margin-bottom: .2em; }
