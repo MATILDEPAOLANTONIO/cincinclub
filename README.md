@@ -52,12 +52,12 @@ Google Fonts, SIL Open Font License: Fraunces, Nunito Sans, Caveat
 | What | Source |
 |---|---|
 | Photos (Duomo, handwriting on black, "I love Milano" T-shirt, cocktails with lip print, aperitivo table, Christmas cocktails, hand with a glass on a shoe) | Found on Pinterest, authors unknown |
-| Stickers (dachshund, "Girls just wanna have fun", disco ball, camera, hand with cocktail, cocker spaniel, balloon dog, tape) | Found on Pinterest, authors unknown; backgrounds removed with ChatGPT (OpenAI) and then cropped and cleaned |
-| Club logo | Made from my own drawing and turned into a sticker with ChatGPT (OpenAI) |
-| Illustration of a woman walking two dogs | Generated with ChatGPT (OpenAI) |
+| Stickers (dachshund, "Girls just wanna have fun", disco ball, camera, hand with cocktail, cocker spaniel, balloon dog, tape) | Found on Pinterest, authors unknown; backgrounds removed with AI and then cropped and cleaned |
+| Club logo | Made from my own drawing and turned into a sticker with AI |
+| Illustration of a woman walking two dogs | Generated with AI |
 
 ### Techniques seen in the course
 HTML structure, CSS (flexbox, grid, responsive design), JavaScript functions and events, GitHub Pages. The code are adapted from the course materials (ale66/learn-web).
 
 ### Use of AI
-AI tools (Claude, Anthropic) were used as a supporting tool, mainly to proofread the wording and check the code for potential errors. All decisions, edits and implementation were made and reviewed by me.
+AI tools were used as a supporting tool, mainly to proofread the wording and check the code for potential errors. All decisions, edits and implementation were made and reviewed by me.
