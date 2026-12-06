@@ -38,14 +38,16 @@ The booking form is a mock-up: no payment is taken and no data is saved. Events,
 
 ## Credits
 
-**Concept and inspiration**
+## Concept and inspiration
+
 Cin Cin Club reworks the concept of Lonely Girls Club (https://www.llgc.co.uk, a UK community for women) for Milan. The page structure and playful tone are inspired by Amiche in Milano (https://amicheinmilano.com). No code or text was copied from either site.
 
 Concept, colour palette, scrapbook style, layout, image selection, texts and codes wewre designed and written by me.
 
-**Fonts** (Google Fonts, SIL Open Font License): Fraunces, Nunito Sans, Caveat
+## Fonts 
+(Google Fonts, SIL Open Font License): Fraunces, Nunito Sans, Caveat
 
-**Images**
+## Images
 
 | What | Source |
 |---|---|
@@ -54,8 +56,8 @@ Concept, colour palette, scrapbook style, layout, image selection, texts and cod
 | Club logo | Made from my own drawing and turned into a sticker with ChatGPT (OpenAI) |
 | Illustration of a woman walking two dogs | Generated with ChatGPT (OpenAI) |
 
-**Techniques seen in the course**
+## Techniques seen in the course
 HTML structure, CSS (flexbox, grid, responsive design), JavaScript functions and events, GitHub Pages. The code are adapted from the course materials (ale66/learn-web).
 
-**Use of AI**
+## Use of AI
 AI tools (Claude, Anthropic) were used as a supporting tool, mainly to proofread the wording and check the code for potential errors. All decisions, edits and implementation were made and reviewed by me.
