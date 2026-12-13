@@ -56,6 +56,9 @@ Google Fonts, SIL Open Font License: Fraunces, Nunito Sans, Caveat
 | Club logo | Made from my own drawing and turned into a sticker with AI |
 | Illustration of a woman walking two dogs | Generated with AI |
 
+### Icons
+Bootstrap Icons (MIT License), https://icons.getbootstrap.com
+
 ### Techniques seen in the course
 HTML structure, CSS (flexbox, grid, responsive design), JavaScript functions and events, GitHub Pages. The code are adapted from the course materials (ale66/learn-web).
 
