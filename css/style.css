@@ -1,151 +1,151 @@
 /* ===== Cin Cin Club - style.css ===== */
 
 /* 1. COLORI */
-      :root {
-        --cream: #FFF6E9;
-        --pink-light: #F8D7DD;
-        --blue-light: #BFDDF2;
-        --blue-logo: #7BA7CB;
-        --burgundy: #6D1F36;
-        --pink-dark: #C23B66;
-        --white: #FFFFFF;
-      }
-      
-      /* 2. BASE */
-      *, *::before, *::after { box-sizing: border-box; }
-      html { scroll-behavior: smooth; scroll-padding-top: 90px; }
-      body {
-        margin: 0;
-        background: var(--cream);
-        color: var(--burgundy);
-        font-family: "Nunito Sans", system-ui, sans-serif;
-        font-size: 1.0625rem;
-        line-height: 1.6;
-      }
-      img { max-width: 100%; height: auto; display: block; }
-      h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 600; line-height: 1.1; margin: 0 0 .5em; }
-      h1 { font-size: clamp(2.6rem, 6vw, 4.2rem); }
-      h2 { font-size: clamp(2rem, 4.5vw, 3rem); }
-      h3 { font-size: 1.5rem; }
-      p { margin: 0 0 1em; }
-      a { color: var(--pink-dark); }
-      a:hover { color: var(--burgundy); }
-      :focus-visible { outline: 3px solid var(--burgundy); outline-offset: 3px; }
-      
-      /* 3. CONTENITORE e BOTTONI */
-      .wrap {
-        max-width: 1120px;
-        margin: 0 auto;
-        /* env(safe-area-inset-*) è lo spazio occupato dalla tacca: il testo non ci finisce sotto */
-        padding-left: max(24px, env(safe-area-inset-left));
-        padding-right: max(24px, env(safe-area-inset-right));
-      }
-      
-      .btn {
-        display: inline-block;
-        background: var(--pink-dark);
-        color: var(--white);
-        font: 700 1rem "Nunito Sans", sans-serif;
-        text-decoration: none;
-        padding: 14px 26px;
-        border: 0;
-        border-radius: 999px;
-        cursor: pointer;
-      }
-      .btn:hover { background: var(--burgundy); color: var(--white); }
-      
-      /* 4. HEADER */
-      .site-header { background: var(--blue-light); }
-      .bar {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-        padding-top: 10px;
-        padding-bottom: 10px;
-      }
-      /* clamp(minimo, preferito, massimo): il logo si adatta alla larghezza dello schermo */
-      .brand img { height: clamp(120px, 28vw, 220px); width: auto; }
-      .nav { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
-      .nav a:not(.btn) { color: var(--burgundy); font-weight: 700; text-decoration: none; }
-      .nav a:not(.btn):hover { text-decoration: underline; }
-      
-      /* 5. HERO */
-      .hero { background: var(--blue-light); padding: 48px 0 90px; overflow: hidden; }
-      .hero .hot { color: var(--pink-dark); display: block; }
-      .lead { font-size: 1.25rem; max-width: 30em; margin-bottom: 1.6em; }
-      
-      /* 6. LAYOUT A DUE COLONNE */
-      .split { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
-      .split > * { flex: 1 1 400px; min-width: 0; }
-      
-      /* 7. COLLAGE SCRAPBOOK */
-      .collage { position: relative; width: 100%; max-width: 520px; aspect-ratio: 1 / 1.1; margin: 0 auto; }
-      .photo { position: absolute; }
-      .photo img { width: 100%; border-radius: 18px; box-shadow: 0 8px 20px rgba(109, 31, 54, .25); }
-      
-      /* una classe per ogni elemento del collage */
-      .c-duomo { left: 8%; top: 5%; width: 58%; transform: rotate(3deg); z-index: 1; }
-      
-      /* 8. SCOTCH E STICKER */
-      /* ".photo .tape" è più specifico di ".photo img", quindi vince e toglie bordi e ombra */
-      .photo .tape {
-        position: absolute;
-        left: 28%;
-        top: -6%;
-        width: 44%;
-        border-radius: 0;
-        box-shadow: none;
-        transform: rotate(-4deg);
-        z-index: 2;
-      }
-      .sticker { position: absolute; height: auto; filter: drop-shadow(0 4px 8px rgba(109, 31, 54, .2)); }
-      
-      /* posizioni del collage dell'hero, tutte in percentuale */
-      .c-disco  { right: 4%;  top: 26%;    width: 44%; transform: rotate(8deg);  z-index: 0; }
-      .c-girls  { left: -8%;  bottom: 10%; width: 40%; transform: rotate(-7deg); z-index: 3; }
-      .c-camera { right: -2%; bottom: 5%;  width: 52%; transform: rotate(6deg);  z-index: 2; }
-      
-      /* 9. STRISCIA */
-      .strip {
-        background: var(--burgundy);
-        color: var(--cream);
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 10px 34px;
-        padding: 16px 24px;
-        font: 600 1.25rem "Fraunces", serif;
-      }
-      
-      /* 10. ABOUT */
-      .about { background: var(--pink-light); padding: 90px 0; }
-      .eyebrow { font-weight: 700; margin: 0 0 10px; }
-      .about h3 { color: var(--pink-dark); font-size: 1.6rem; }
-      
-      /* collage di questa sezione: più basso di quello dell'hero */
-      .collage-about { aspect-ratio: 1 / .95; }
-      .c-love      { left: 0;   top: 4%;  width: 46%; transform: rotate(-3deg); }
-      .c-dachshund { right: 2%; top: 3%;  width: 42%; transform: rotate(-3deg); z-index: 1; }
-      .c-shirt     { right: 0;  top: 37%; width: 54%; transform: rotate(4deg);  z-index: 2; }
-      .c-cocker    { left: -4%; bottom: 2%; width: 20%; transform: rotate(-4deg); }
+:root {
+  --cream: #FFF6E9;
+  --pink-light: #F8D7DD;
+  --blue-light: #BFDDF2;
+  --blue-logo: #7BA7CB;
+  --burgundy: #6D1F36;
+  --pink-dark: #C23B66;
+  --white: #FFFFFF;
+}
 
-      /* 11. MEMORIES */
-      .memories { background: var(--cream); padding: 90px 0; }
-      .collage-memories { aspect-ratio: 1 / 1.05; }
+/* 2. BASE */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--burgundy);
+  font-family: "Nunito Sans", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 600; line-height: 1.1; margin: 0 0 .5em; }
+h1 { font-size: clamp(2.6rem, 6vw, 4.2rem); }
+h2 { font-size: clamp(2rem, 4.5vw, 3rem); }
+h3 { font-size: 1.5rem; }
+p { margin: 0 0 1em; }
+a { color: var(--pink-dark); }
+a:hover { color: var(--burgundy); }
+:focus-visible { outline: 3px solid var(--burgundy); outline-offset: 3px; }
 
-      /* cornice polaroid: bianca, con il bordo più alto in basso */
-      .polaroid { background: var(--white); padding: 10px 10px 40px; box-shadow: 0 8px 20px rgba(109, 31, 54, .25); }
-      
-      /* ".polaroid .main" è più specifico di ".photo img": toglie angoli e ombra alla foto interna */
-      .polaroid .main { border-radius: 0; box-shadow: none; aspect-ratio: 2 / 3; object-fit: cover; }
-      
-      .c-cocktails { left: 4%; top: 4%; width: 64%; transform: rotate(-3deg); }
-      .c-glass     { right: 0; bottom: 0; width: 40%; transform: rotate(7deg); z-index: 2; }
-      
-      /* scritta a mano */
-      .hand { font: 600 1.8rem "Caveat", cursive; color: var(--pink-dark); margin-top: 18px; }
+/* 3. CONTENITORE e BOTTONI */
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  /* env(safe-area-inset-*) è lo spazio occupato dalla tacca: il testo non ci finisce sotto */
+  padding-left: max(24px, env(safe-area-inset-left));
+  padding-right: max(24px, env(safe-area-inset-right));
+}
+
+.btn {
+  display: inline-block;
+  background: var(--pink-dark);
+  color: var(--white);
+  font: 700 1rem "Nunito Sans", sans-serif;
+  text-decoration: none;
+  padding: 14px 26px;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.btn:hover { background: var(--burgundy); color: var(--white); }
+
+/* 4. HEADER */
+.site-header { background: var(--blue-light); }
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+/* clamp(minimo, preferito, massimo): il logo si adatta alla larghezza dello schermo */
+.brand img { height: clamp(120px, 28vw, 220px); width: auto; }
+.nav { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
+.nav a:not(.btn) { color: var(--burgundy); font-weight: 700; text-decoration: none; }
+.nav a:not(.btn):hover { text-decoration: underline; }
+
+/* 5. HERO */
+.hero { background: var(--blue-light); padding: 48px 0 90px; overflow: hidden; }
+.hero .hot { color: var(--pink-dark); display: block; }
+.lead { font-size: 1.25rem; max-width: 30em; margin-bottom: 1.6em; }
+
+/* 6. LAYOUT A DUE COLONNE */
+.split { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
+.split > * { flex: 1 1 400px; min-width: 0; }
+
+/* 7. COLLAGE SCRAPBOOK */
+.collage { position: relative; width: 100%; max-width: 520px; aspect-ratio: 1 / 1.1; margin: 0 auto; }
+.photo { position: absolute; }
+.photo img { width: 100%; border-radius: 18px; box-shadow: 0 8px 20px rgba(109, 31, 54, .25); }
+
+/* una classe per ogni elemento del collage */
+.c-duomo { left: 8%; top: 5%; width: 58%; transform: rotate(3deg); z-index: 1; }
+
+/* 8. SCOTCH E STICKER */
+/* ".photo .tape" è più specifico di ".photo img", quindi vince e toglie bordi e ombra */
+.photo .tape {
+  position: absolute;
+  left: 28%;
+  top: -6%;
+  width: 44%;
+  border-radius: 0;
+  box-shadow: none;
+  transform: rotate(-4deg);
+  z-index: 2;
+}
+.sticker { position: absolute; height: auto; filter: drop-shadow(0 4px 8px rgba(109, 31, 54, .2)); }
+
+/* posizioni del collage dell'hero, tutte in percentuale */
+.c-disco  { right: 4%;  top: 26%;    width: 44%; transform: rotate(8deg);  z-index: 0; }
+.c-girls  { left: -8%;  bottom: 10%; width: 40%; transform: rotate(-7deg); z-index: 3; }
+.c-camera { right: -2%; bottom: 5%;  width: 52%; transform: rotate(6deg);  z-index: 2; }
+
+/* 9. STRISCIA */
+.strip {
+  background: var(--burgundy);
+  color: var(--cream);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 34px;
+  padding: 16px 24px;
+  font: 600 1.25rem "Fraunces", serif;
+}
+
+/* 10. ABOUT */
+.about { background: var(--pink-light); padding: 90px 0; }
+.eyebrow { font-weight: 700; margin: 0 0 10px; }
+.about h3 { color: var(--pink-dark); font-size: 1.6rem; }
+
+/* collage di questa sezione: più basso di quello dell'hero */
+.collage-about { aspect-ratio: 1 / .95; }
+.c-love      { left: 0;   top: 4%;  width: 46%; transform: rotate(-3deg); }
+.c-dachshund { right: 2%; top: 3%;  width: 42%; transform: rotate(-3deg); z-index: 1; }
+.c-shirt     { right: 0;  top: 37%; width: 54%; transform: rotate(4deg);  z-index: 2; }
+.c-cocker    { left: -4%; bottom: 2%; width: 20%; transform: rotate(-4deg); }
+
+/* 11. MEMORIES */
+.memories { background: var(--cream); padding: 90px 0; }
+.collage-memories { aspect-ratio: 1 / 1.05; }
+
+/* cornice polaroid: bianca, con il bordo più alto in basso */
+.polaroid { background: var(--white); padding: 10px 10px 40px; box-shadow: 0 8px 20px rgba(109, 31, 54, .25); }
+
+/* ".polaroid .main" è più specifico di ".photo img": toglie angoli e ombra alla foto interna */
+.polaroid .main { border-radius: 0; box-shadow: none; aspect-ratio: 2 / 3; object-fit: cover; }
+
+.c-cocktails { left: 4%; top: 4%; width: 64%; transform: rotate(-3deg); }
+.c-glass     { right: 0; bottom: 0; width: 40%; transform: rotate(7deg); z-index: 2; }
+
+/* scritta a mano */
+.hand { font: 600 1.8rem "Caveat", cursive; color: var(--pink-dark); margin-top: 18px; }
 
 /* 12. EVENTS */
 .events { background: var(--burgundy); color: var(--cream); padding: 90px 0; }
@@ -163,14 +163,14 @@
 
 /* CAROSELLO su schermi stretti: le card diventano una riga che si scorre con il dito */
 @media (max-width: 900px) {
-  .cards {
-    display: flex;
-    overflow-x: auto;
-    gap: 16px;
-    padding-bottom: 12px;
-    scroll-snap-type: x mandatory;   /* la riga "si aggancia" a ogni card */
-  }
-  .card { flex: 0 0 80%; scroll-snap-align: center; }
+.cards {
+display: flex;
+overflow-x: auto;
+gap: 16px;
+padding-bottom: 12px;
+scroll-snap-type: x mandatory;   /* la riga "si aggancia" a ogni card */
+}
+.card { flex: 0 0 80%; scroll-snap-align: center; }
 }
 
 /* 13. HOW IT WORKS */
@@ -209,15 +209,15 @@ details p { margin: .6em 0 0; }
 .details { list-style: none; margin: 0; padding: 0; }
 /* ogni riga è una griglia a due colonne */
 .details li {
-  display: grid;
-  grid-template-columns: 8.5em 1fr;
-  gap: 12px;
-  padding: 10px 0;
-  border-bottom: 1px solid rgba(109, 31, 54, .25);
+display: grid;
+grid-template-columns: 8.5em 1fr;
+gap: 12px;
+padding: 10px 0;
+border-bottom: 1px solid rgba(109, 31, 54, .25);
 }
 /* su telefono le due colonne diventano una sopra l'altra */
 @media (max-width: 480px) {
-  .details li { grid-template-columns: 1fr; gap: 2px; }
+.details li { grid-template-columns: 1fr; gap: 2px; }
 }
 .event-photo img { width: 100%; border-radius: 18px; box-shadow: 0 8px 20px rgba(109, 31, 54, .25); }
 
@@ -226,12 +226,17 @@ details p { margin: .6em 0 0; }
 .booking-form { display: grid; gap: 8px; }
 .booking-form label { font-weight: 700; margin-top: 10px; }
 .booking-form input, .booking-form select {
-  font: inherit;
-  padding: 12px 14px;
-  border: 2px solid var(--burgundy);
-  border-radius: 12px;
-  background: var(--white);
-  color: var(--burgundy);
+font: inherit;
+padding: 12px 14px;
+border: 2px solid var(--burgundy);
+border-radius: 12px;
+background: var(--white);
+color: var(--burgundy);
 }
 .booking-form .btn { margin-top: 18px; justify-self: start; }
 .form-message { font-weight: 700; margin-top: 16px; }
+
+.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 18px; }
+/* le icone SVG sono nere: invert(1) le rende bianche */
+.site-footer img { width: 24px; height: 24px; filter: invert(1); }
+.site-footer a:hover img { opacity: .7; }
