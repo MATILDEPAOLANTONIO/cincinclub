@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:wght@600&family=Nunito+Sans:wght@400;700&display=swap');
+
+.reveal-viewport { background-color: #FFF6E9 !important; }
+
+.reveal, .reveal p, .reveal li { color: #6D1F36 !important; font-family: 'Nunito Sans', sans-serif; }
+
+/* titoli in Fraunces */
+.reveal h1, .reveal h2, .reveal h3, .reveal .title {
+  color: #6D1F36 !important; font-family: 'Fraunces', serif !important; font-weight: 600;
+}
+
+/* slide del titolo: tutto bordeaux, compreso il mio nome */
+#title-slide, #title-slide * { color: #6D1F36 !important; }
+
+.reveal a { color: #C23B66 !important; }
+.reveal code { color: #C23B66; }
+
+/* sfondo bordeaux: testi crema */
+.on-dark, .on-dark *, .on-dark h2, .on-dark h3 { color: #FFF6E9 !important; }
+.on-dark code { color: #F8D7DD !important; }
+.on-dark .sw { border-color: #FFF6E9; }
+
+.big { font-family: 'Fraunces', serif; font-size: 1.5em; line-height: 1.3; margin-bottom: .8em; }
+
+/* colonne più compatte */
+.reveal .columns { font-size: .85em; }
+
+.reveal .slide-logo { height: 9rem !important; max-height: 9rem !important; max-width: 400px !important; width: auto !important; }
+
+.reveal .footer, .reveal .footer a { color: #6D1F36 !important; }
+
+.sw { display: inline-block; width: 1.3em; height: 1.3em; border-radius: 50%; margin-right: .3em; vertical-align: middle; border: 1px solid #6D1F36; }
+
+/* codice più piccolo, che va a capo invece di uscire */
+.reveal pre code { font-size: .85em; white-space: pre-wrap; max-height: none; }
+.reveal pre { width: 100%; }
+
+.reveal img { border-radius: 10px; }
+
+.reveal img.shot { border: 4px solid #6D1F36; border-radius: 12px; }
+.reveal .on-dark img.shot { border-color: #FFF6E9; }
+
+.row { display: flex; gap: .7em; justify-content: center; align-items: stretch; margin: .6em 0; }
+.row > * { flex: 1; }
+.arrow { flex: 0 0 auto !important; align-self: center; font-size: 1.8em; }
+.card { background: #fff; border-radius: 16px; padding: .7em .8em; box-shadow: 0 4px 12px rgba(109,31,54,.2); text-align: center; font-size: .75em; line-height: 1.25; }
+.card .ico { display: block; font-family: 'Fraunces', serif; font-size: 1.8em; color: #C23B66; }
+.card strong { display: block; font-size: 1.1em; margin: .2em 0; }
+.reveal .on-dark .card, .reveal .on-dark .card * { color: #6D1F36 !important; }
+
+.chips { text-align: center; }
+.chip { display: inline-block; background: rgba(255,255,255,.75); border-radius: 999px; padding: .25em .9em; margin: .15em; font-size: .65em; font-weight: 700; }
+
+.swatches { display: flex; gap: 1.6em; justify-content: center; margin: .6em 0; }
+.group { text-align: center; }
+.gl { font-size: .6em; margin: 0 0 .3em; text-transform: uppercase; letter-spacing: .08em; }
+.swatch { display: inline-flex; align-items: center; justify-content: center; width: 4.6em; height: 3.2em; border-radius: 12px; font-size: .55em; font-weight: 700; margin: 0 .2em; border: 2px solid #FFF6E9; }
+.reveal .on-dark .swatch.light { color: #6D1F36 !important; }
+.reveal .on-dark .swatch.dark { color: #FFF6E9 !important; }
+
+.cap { display: block; font-size: .6em; margin-top: .3em; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: .7em; }
+.grid2 .card { text-align: left; }
+.num { color: #C23B66; font-family: 'Fraunces', serif; font-size: 1.4em; }
+
+.grid2 .card { font-size: .5em; padding: .6em .8em; }
+.grid2 { gap: .5em; }
+
+.reveal table { font-size: .6em; margin: .4em auto; }
+.reveal table th, .reveal table td { padding: .35em .6em; color: #6D1F36 !important; }
+
+.reveal .on-dark pre { background: rgba(255,255,255,.12); box-shadow: none; }
+
+.mail { background: #fff; border-radius: 14px; padding: .6em .9em; box-shadow: 0 4px 12px rgba(109,31,54,.2); font-size: .6em; text-align: left; line-height: 1.35; }
+.mail .line { border-bottom: 1px solid rgba(109,31,54,.2); padding: .3em 0; }
+
+.row.four .card { font-size: .65em; }
+
+.row.small .card { font-size: .5em; padding: .4em .6em; }
+.row.small .card .ico { font-size: 2em; }
+
+.reveal .arrow, .reveal .arrow * { color: #6D1F36 !important; margin: 0; font-weight: 700; }
+.reveal section.on-dark .arrow, .reveal section.on-dark .arrow * { color: #FFF6E9 !important; }
+
+.reveal section.on-dark .chip, .reveal section.on-dark .chip * { color: #6D1F36 !important; }
+
+.small-code pre code { font-size: .62em !important; }
+.small-code p { font-size: .65em; margin: .2em 0; }

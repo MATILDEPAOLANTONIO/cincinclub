@@ -1,0 +1,296 @@
+---
+title: "Cin Cin Club"
+subtitle: "A girls' community website for Milan"
+author: "Matilde Paolantonio"
+institute: "Web Communication · a.a. 2026/2027"
+title-slide-attributes:
+  data-background-color: "#BFDDF2"
+format:
+  revealjs:
+    logo: ../images/logo.png
+    embed-resources: true
+    slide-number: true
+    theme: simple
+    css: custom.css
+    footer: "[matildepaolantonio.github.io/cincinclub](https://matildepaolantonio.github.io/cincinclub/)"
+---
+
+## The idea {background-color="#F8D7DD"}
+
+::: {.big}
+Starting over in a new city is exciting.<br>
+**But meeting people takes time.**
+:::
+
+Cin Cin Club makes the first step easier: casual events, a friendly group chat and no need to know anyone beforehand.
+
+*A club created by girls, open to everyone.*
+
+## From a UK community to Milan {background-color="#FFF6E9"}
+
+:::: {.row}
+::: {.card}
+<span class="ico">UK</span>**Lonely Girls Club**
+A community with paid events
+:::
+::: {.arrow}
+→
+:::
+::: {.card}
+<span class="ico">Milan</span>**Cin Cin Club**
+Same idea, new identity
+:::
+::::
+
+- **Kept:** events you can book online
+- **Changed:** city, colours, texts and a scrapbook style
+- **Inspired by:** the page structure of Amiche in Milano
+
+## Design: the colour palette {background-color="#6D1F36" .on-dark}
+
+:::: {.row}
+::: {.card}
+<span class="ico">1</span>**Background**
+
+<span class="swatch light" style="background:#FFF6E9">#FFF6E9</span><span class="swatch light" style="background:#BFDDF2">#BFDDF2</span><span class="swatch light" style="background:#F8D7DD">#F8D7DD</span>
+
+The calm base: sections alternate between these
+:::
+::: {.card}
+<span class="ico">2</span>**Important**
+
+<span class="swatch dark" style="background:#6D1F36">#6D1F36</span>
+
+Titles, text and footer: what must be read
+:::
+::: {.card}
+<span class="ico">3</span>**Highlight**
+
+<span class="swatch dark" style="background:#C23B66">#C23B66</span>
+
+Buttons and links: what must be clicked
+:::
+::::
+
+:::: {.row .small}
+::: {.card}
+<span class="ico" style="font-family:'Fraunces',serif">Aa</span>**Fraunces**
+Titles
+:::
+::: {.card}
+<span class="ico" style="font-family:'Nunito Sans',sans-serif">Aa</span>**Nunito Sans**
+Text
+:::
+::: {.card}
+<span class="ico" style="font-family:'Caveat',cursive">Aa</span>**Caveat**
+Handwriting
+:::
+::::
+
+## Technology {background-color="#BFDDF2"}
+
+:::: {.row}
+::: {.card}
+<span class="ico">HTML5</span>Semantic tags: header, main, section, article, footer
+:::
+::: {.card}
+<span class="ico">CSS3</span>Flexbox, grid, custom properties, media queries, scroll-snap
+:::
+::: {.card}
+<span class="ico">JS</span>No libraries: functions, events and the DOM
+:::
+::::
+
+::: {.chips}
+<span class="chip">No CMS</span> <span class="chip">No frameworks</span> <span class="chip">W3C validated</span> <span class="chip">GitHub Pages</span> <span class="chip">Online dependencies: only Google Fonts</span> <span class="chip">Images and icons: local files, credited in the README</span>
+:::
+
+## A scrapbook made of percentages {background-color="#F8D7DD"}
+
+:::: {.columns}
+::: {.column width="58%"}
+`css/style.css`, lines 84, 85 and 89
+
+```css
+84: .collage { position: relative; width: 100%; max-width: 520px; aspect-ratio: 1 / 1.1; margin: 0 auto; }
+85: .photo { position: absolute; }
+89: .c-duomo { left: 8%; top: 5%; width: 58%; transform: rotate(3deg); z-index: 1; }
+```
+:::
+::: {.column width="42%"}
+![](img/collage.png){.shot}
+:::
+::::
+
+Every position is a percentage of the box: the whole collage scales together.
+
+## JavaScript: booking total {background-color="#FFF6E9"}
+
+:::: {.columns}
+::: {.column width="62%" .small-code}
+**1 · A function** (`js/main.js`, lines 10–13)
+
+```js
+10: function totalPrice(spots, price) {
+11:   let total = spots * price;
+12:   return total;
+13: }
+```
+
+**2 · The DOM and an event**
+
+```js
+15: const form = document.querySelector('#booking-form');
+18: form.addEventListener('submit', (event) => {
+19:   event.preventDefault();
+22:   const spots = parseInt(document.querySelector('#seats').value);
+26:   let total = totalPrice(spots, price);
+31:   message.textContent = `… × €${price} = €${total}`;
+```
+:::
+::: {.column width="38%"}
+![](img/booking.png){.shot}
+:::
+::::
+
+Same structure as `marks2pc`, seen in class. Line 31 is shortened. Demo only: no payment, no data saved.
+
+## How I built it {background-color="#6D1F36" .on-dark}
+
+:::: {.row .four}
+::: {.card}
+<span class="ico">1</span>**Design**
+A mock-up with colours, fonts and the scrapbook collages
+:::
+::: {.arrow}
+→
+:::
+::: {.card}
+<span class="ico">2</span>**Build**
+HTML, CSS and JS, one section at a time
+:::
+::: {.arrow}
+→
+:::
+::: {.card}
+<span class="ico">3</span>**Publish**
+One commit per step, on GitHub Pages
+:::
+::: {.arrow}
+→
+:::
+::: {.card}
+<span class="ico">4</span>**Check**
+W3C validators and tests on a real phone
+:::
+::::
+
+::: {.chips}
+<span class="chip">index.html</span> <span class="chip">events/</span> <span class="chip">css/style.css</span> <span class="chip">js/main.js</span> <span class="chip">images/</span> <span class="chip">presentation/</span>
+:::
+
+## Social presence {background-color="#BFDDF2"}
+
+| Channel | Goal | What we post | When |
+|---|---|---|---|
+| **Instagram** (@cincinclub.milano, planned) | Discovery | Event teasers, polaroid recaps, stories with polls | 3 posts a week |
+| **WhatsApp community** | Coordination | Announcements, reminders, last-minute plans | After every event |
+| **TikTok** | Reach | 15-second recap videos | Weekly, later |
+| **Facebook, YouTube** | Archive | Event pages, longer recap videos | Per event, later |
+
+The links on the site are stubs.
+
+## Email and WhatsApp {background-color="#F8D7DD"}
+
+:::: {.columns}
+::: {.column width="48%"}
+::: {.mail}
+::: {.line}
+**To:** new friends · **Subject:** Your December cin cin
+:::
+::: {.line}
+**1** · This month's events: three cards with date and price
+:::
+::: {.line}
+**2** · A little memory: the polaroid of the month
+:::
+::: {.line}
+**3** · Say hi: join the WhatsApp community
+:::
+:::
+:::
+::: {.column width="52%"}
+- **Newsletter:** one email a month, the first Monday
+- **Sign-up:** a form in the site footer, with consent
+- **Tool:** a free mailing service (Mailchimp or Buttondown)
+- **WhatsApp:** an announcements channel, plus a chat for plans
+:::
+::::
+
+## First month plan {background-color="#FFF6E9"}
+
+| Week | Instagram | WhatsApp and email |
+|---|---|---|
+| **1** | 3 teaser posts: "Something is coming" | Open the community and invite the first friends |
+| **2** | First event: stories live from the aperitivo | Collect emails at the event |
+| **3** | Recap post with the polaroids of the night | Send the first newsletter |
+| **4** | Announce the next events | Reminder in the group 72 hours before |
+
+## Roadmap {background-color="#6D1F36" .on-dark}
+
+:::: {.row}
+::: {.card}
+<span class="ico">Now</span>A model site with 3 event pages and a demo booking
+:::
+::: {.arrow}
+→
+:::
+::: {.card}
+<span class="ico">Next 3 months</span>Real bookings, a live newsletter, Instagram and WhatsApp channels
+:::
+::: {.arrow}
+→
+:::
+::: {.card}
+<span class="ico">Next year</span>A photo archive of the memories, more cities, partner venues
+:::
+::::
+
+## Lessons learnt {background-color="#BFDDF2"}
+
+:::: {.grid2}
+::: {.card}
+<span class="num">01</span> **CSS without JavaScript**
+Learning how to create a functional carousel using CSS only, without relying on JavaScript.
+:::
+::: {.card}
+<span class="num">02</span> **Responsive Design**
+Understanding how to adapt layouts and elements to different screen sizes, ensuring a consistent experience across desktop, tablet and mobile.
+:::
+::: {.card}
+<span class="num">03</span> **Visual Identity & Consistency**
+Learning how to translate a brand identity into a consistent digital experience through colours, typography, images and visual elements.
+:::
+::: {.card}
+<span class="num">04</span> **Problem Solving**
+Improving my ability to identify code errors, test solutions and refine the website through trial and error.
+:::
+::::
+
+## Cin cin! {background-color="#F8D7DD"}
+
+:::: {.row}
+::: {.card}
+<span class="ico">Site</span>[cincinclub](https://matildepaolantonio.github.io/cincinclub/)
+:::
+::: {.card}
+<span class="ico">Code</span>[GitHub repository](https://github.com/MATILDEPAOLANTONIO/cincinclub)
+:::
+::: {.card}
+<span class="ico">Slides</span>[This presentation](https://matildepaolantonio.github.io/cincinclub/presentation/slides.html)
+:::
+::::
+
+::: {.big}
+Thank you ♡
+:::
