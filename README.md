@@ -6,6 +6,8 @@ Cin Cin Club is a refactoring proposal: a girls' community website for Milan.
 
 **Live site:** https://matildepaolantonio.github.io/cincinclub/
 
+**Presentation:** https://matildepaolantonio.github.io/cincinclub/presentation/slides.html
+
 ## What the site includes
 
 - Home page with hero, about, memories, upcoming events, how it works, FAQ and join sections
