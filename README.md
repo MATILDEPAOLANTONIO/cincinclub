@@ -32,6 +32,7 @@ css/style.css
 js/main.js
 images/
 README.md
+presentation/
 ```
 
 ## Mock-ups and demo content
@@ -44,7 +45,7 @@ The booking form is a mock-up: no payment is taken and no data is saved. Events,
 
 Cin Cin Club reworks the concept of Lonely Girls Club (https://www.llgc.co.uk, a UK community for women) for Milan. The page structure and playful tone are inspired by Amiche in Milano (https://amicheinmilano.com). No code or text was copied from either site.
 
-Concept, colour palette, scrapbook style, layout, image selection, texts and codes were designed and written by me.
+Concept, colour palette, scrapbook style, layout, image selection, texts and code were designed and written by me.
 
 ### Fonts 
 Google Fonts, SIL Open Font License: Fraunces, Nunito Sans, Caveat
@@ -62,7 +63,7 @@ Google Fonts, SIL Open Font License: Fraunces, Nunito Sans, Caveat
 Bootstrap Icons (MIT License), https://icons.getbootstrap.com
 
 ### Techniques seen in the course
-HTML structure, CSS (flexbox, grid, responsive design), JavaScript functions and events, GitHub Pages. The code are adapted from the course materials (ale66/learn-web).
+HTML structure, CSS (flexbox, grid, responsive design), JavaScript functions and events, GitHub Pages. The code is adapted from the course materials (ale66/learn-web).
 
 ### Use of AI
 AI tools were used as a supporting tool, mainly to proofread the wording and check the code for potential errors. All decisions, edits and implementation were made and reviewed by me.
