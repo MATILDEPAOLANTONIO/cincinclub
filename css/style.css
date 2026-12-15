@@ -124,7 +124,7 @@ a:hover { color: var(--burgundy); }
 .eyebrow { font-weight: 700; margin: 0 0 10px; }
 .about h3 { color: var(--pink-dark); font-size: 1.6rem; }
 
-/* collage di questa sezione: più basso di quello dell'hero */
+/* collage di questa sezione */
 .collage-about { aspect-ratio: 1 / .95; }
 .c-love      { left: 0;   top: 4%;  width: 46%; transform: rotate(-3deg); }
 .c-dachshund { right: 2%; top: 3%;  width: 42%; transform: rotate(-3deg); z-index: 1; }
@@ -188,7 +188,7 @@ scroll-snap-type: x mandatory;   /* la riga "si aggancia" a ogni card */
 details { border-bottom: 1px solid var(--pink-dark); padding: 16px 0; }
 summary { font: 600 1.35rem "Fraunces", serif; cursor: pointer; }
 details p { margin: .6em 0 0; }
-/* il cane palloncino sta nel margine a destra: su schermi stretti non c'è spazio, quindi sparisce */
+/* il cane palloncino sta nel margine a destra: su schermi piccoli non c'è spazio, e quindi sparisce */
 .c-balloon { right: 4%; top: 60px; width: 130px; transform: rotate(8deg); }
 @media (max-width: 1100px) { .c-balloon { display: none; } }
 
